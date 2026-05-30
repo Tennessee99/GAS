@@ -1,0 +1,15 @@
+{
+	"version": 1,
+	"changelists": [
+		{
+			"guid": "00000000000000000000000000000000",
+			"description": "Default Uncontrolled Changelist",
+			"files": [
+				"E:/GAS/GASstudy/Content/GasStudy/Characters/PlayerCharacter/BP_PlayerCharacter.uasset",
+				"E:/GAS/GASstudy/Content/GasStudy/AbilitySystem/Abilities/PlayerAbilities/GA_GS_Primary.uasset",
+				"E:/GAS/GASstudy/Content/GasStudy/AbilitySystem/Abilities/EnemyAbilities/GA_GS_HitReact.uasset",
+				"E:/GAS/GASstudy/Content/GasStudy/AbilitySystem/Abilities/PlayerAbilities/GA_Primary.uasset"
+			]
+		}
+	]
+}

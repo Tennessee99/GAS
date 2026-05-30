@@ -1,0 +1,8 @@
+{
+	"SourceFiles": [
+		"E:\\GAS\\GASstudy\\Source\\GASstudy\\GASstudy.Build.cs",
+		"E:\\GAS\\GASstudy\\Source\\GASstudy.Target.cs",
+		"E:\\GAS\\GASstudy\\Source\\GASstudyEditor.Target.cs"
+	],
+	"EngineVersion": "5.7.4"
+}

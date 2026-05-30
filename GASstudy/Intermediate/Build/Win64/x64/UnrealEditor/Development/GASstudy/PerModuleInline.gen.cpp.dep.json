@@ -1,0 +1,14 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "e:\\gas\\gasstudy\\intermediate\\build\\win64\\x64\\unrealeditor\\development\\gasstudy\\permoduleinline.gen.cpp",
+        "ProvidedModule": "",
+        "PCH": "e:\\gas\\gasstudy\\intermediate\\build\\win64\\x64\\gasstudyeditor\\development\\unrealed\\sharedpch.unrealed.project.valapi.valexpapi.cpp20.h.pch",
+        "Includes": [
+            "e:\\gas\\gasstudy\\intermediate\\build\\win64\\x64\\unrealeditor\\development\\gasstudy\\definitions.gasstudy.h",
+            "e:\\ue_5.7\\engine\\source\\runtime\\core\\public\\hal\\permoduleinline.inl"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}

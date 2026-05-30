@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Config">
+      <UniqueIdentifier>{FA535FFB-25E1-3D20-B416-52F9BE21E06E}</UniqueIdentifier>
+    </Filter>
+    <None Include="..\..\Config\DefaultEditor.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\Config\DefaultEngine.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\Config\DefaultGame.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\Config\DefaultGameplayTags.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\Config\DefaultInput.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\GASstudy.uproject" />
+    <Filter Include="Source">
+      <UniqueIdentifier>{F31BBDD1-B3E8-3BCC-9652-680E16935819}</UniqueIdentifier>
+    </Filter>
+    <None Include="..\..\Source\GASstudy.Target.cs">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="..\..\Source\GASstudyEditor.Target.cs">
+      <Filter>Source</Filter>
+    </None>
+    <Filter Include="Source\GASstudy">
+      <UniqueIdentifier>{A4E5E046-E726-3E4C-B38A-1A3051795C7B}</UniqueIdentifier>
+    </Filter>
+    <None Include="..\..\Source\GASstudy\GASstudy.Build.cs">
+      <Filter>Source\GASstudy</Filter>
+    </None>
+    <ClCompile Include="..\..\Source\GASstudy\GASstudy.cpp">
+      <Filter>Source\GASstudy</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\GASstudy\GASstudy.h">
+      <Filter>Source\GASstudy</Filter>
+    </ClInclude>
+    <Filter Include="Source\GASstudy\Private">
+      <UniqueIdentifier>{41908943-0D61-3393-9D11-2AEFF6475C65}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source\GASstudy\Private\AbilitySystem">
+      <UniqueIdentifier>{2551AAE8-AD75-3249-8D4D-C64D82CF785A}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source\GASstudy\Private\AbilitySystem\Abilities">
+      <UniqueIdentifier>{7F57DA41-156E-3591-B4A3-8CF928F80B1B}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source\GASstudy\Private\AbilitySystem\Abilities\Enemy">
+      <UniqueIdentifier>{1071A5C7-858A-3DCD-B3DB-0ECD96E92C96}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\GASstudy\Private\AbilitySystem\Abilities\Enemy\GS_HitReact.cpp">
+      <Filter>Source\GASstudy\Private\AbilitySystem\Abilities\Enemy</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\GASstudy\Private\AbilitySystem\Abilities\GS_GameplayAbility.cpp">
+      <Filter>Source\GASstudy\Private\AbilitySystem\Abilities</Filter>
+    </ClCompile>
+    <Filter Include="Source\GASstudy\Private\AbilitySystem\Abilities\Player">
+      <UniqueIdentifier>{43E6F5C7-E3DB-3B69-A321-F312D55B3416}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\GASstudy\Private\AbilitySystem\Abilities\Player\GS_Primary.cpp">
+      <Filter>Source\GASstudy\Private\AbilitySystem\Abilities\Player</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\GASstudy\Private\AbilitySystem\GS_AbilitySystemComponent.cpp">
+      <Filter>Source\GASstudy\Private\AbilitySystem</Filter>
+    </ClCompile>
+    <Filter Include="Source\GASstudy\Private\Character">
+      <UniqueIdentifier>{26CCB435-50D2-3FF9-B22C-C6AF0BC3FF97}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\GASstudy\Private\Character\BaseCharacter.cpp">
+      <Filter>Source\GASstudy\Private\Character</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\GASstudy\Private\Character\GS_EnemyCharacter.cpp">
+      <Filter>Source\GASstudy\Private\Character</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\GASstudy\Private\Character\PlayerCharacter.cpp">
+      <Filter>Source\GASstudy\Private\Character</Filter>
+    </ClCompile>
+    <Filter Include="Source\GASstudy\Private\GameplayTags">
+      <UniqueIdentifier>{8CBB6B24-0DD1-3EC7-82EA-45301CA22F5A}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\GASstudy\Private\GameplayTags\GSTags.cpp">
+      <Filter>Source\GASstudy\Private\GameplayTags</Filter>
+    </ClCompile>
+    <Filter Include="Source\GASstudy\Private\Player">
+      <UniqueIdentifier>{93CB23DE-6A69-3B17-80D4-4E0CA0BFBAF1}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\GASstudy\Private\Player\GS_PlayerController.cpp">
+      <Filter>Source\GASstudy\Private\Player</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\GASstudy\Private\Player\GS_PlayerState.cpp">
+      <Filter>Source\GASstudy\Private\Player</Filter>
+    </ClCompile>
+    <Filter Include="Source\GASstudy\Public">
+      <UniqueIdentifier>{05AB96E8-4C3A-31FD-A8CB-F1EB848D3F0A}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source\GASstudy\Public\AbilitySystem">
+      <UniqueIdentifier>{1EF49134-41F6-3108-9C8B-04A9A70C7D39}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source\GASstudy\Public\AbilitySystem\Abilities">
+      <UniqueIdentifier>{56833760-CF24-3990-A3A9-61498840AF60}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source\GASstudy\Public\AbilitySystem\Abilities\Enemy">
+      <UniqueIdentifier>{8E054659-A6C6-3E0F-B143-53DDAE9AF799}</UniqueIdentifier>
+    </Filter>
+    <ClInclude Include="..\..\Source\GASstudy\Public\AbilitySystem\Abilities\Enemy\GS_HitReact.h">
+      <Filter>Source\GASstudy\Public\AbilitySystem\Abilities\Enemy</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\GASstudy\Public\AbilitySystem\Abilities\GS_GameplayAbility.h">
+      <Filter>Source\GASstudy\Public\AbilitySystem\Abilities</Filter>
+    </ClInclude>
+    <Filter Include="Source\GASstudy\Public\AbilitySystem\Abilities\Player">
+      <UniqueIdentifier>{03709B36-3F7C-3B96-993E-2BF462940CC6}</UniqueIdentifier>
+    </Filter>
+    <ClInclude Include="..\..\Source\GASstudy\Public\AbilitySystem\Abilities\Player\GS_Primary.h">
+      <Filter>Source\GASstudy\Public\AbilitySystem\Abilities\Player</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\GASstudy\Public\AbilitySystem\GS_AbilitySystemComponent.h">
+      <Filter>Source\GASstudy\Public\AbilitySystem</Filter>
+    </ClInclude>
+    <Filter Include="Source\GASstudy\Public\Character">
+      <UniqueIdentifier>{6E780422-1E22-382A-8CF3-2E771EF95154}</UniqueIdentifier>
+    </Filter>
+    <ClInclude Include="..\..\Source\GASstudy\Public\Character\BaseCharacter.h">
+      <Filter>Source\GASstudy\Public\Character</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\GASstudy\Public\Character\GS_EnemyCharacter.h">
+      <Filter>Source\GASstudy\Public\Character</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\GASstudy\Public\Character\PlayerCharacter.h">
+      <Filter>Source\GASstudy\Public\Character</Filter>
+    </ClInclude>
+    <Filter Include="Source\GASstudy\Public\GameplayTags">
+      <UniqueIdentifier>{2AB9CF00-6229-30CC-8CC6-EF600E98C9D0}</UniqueIdentifier>
+    </Filter>
+    <ClInclude Include="..\..\Source\GASstudy\Public\GameplayTags\GSTags.h">
+      <Filter>Source\GASstudy\Public\GameplayTags</Filter>
+    </ClInclude>
+    <Filter Include="Source\GASstudy\Public\Player">
+      <UniqueIdentifier>{731B291E-A050-3157-B1C9-7B2889102F24}</UniqueIdentifier>
+    </Filter>
+    <ClInclude Include="..\..\Source\GASstudy\Public\Player\GS_PlayerController.h">
+      <Filter>Source\GASstudy\Public\Player</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\GASstudy\Public\Player\GS_PlayerState.h">
+      <Filter>Source\GASstudy\Public\Player</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>

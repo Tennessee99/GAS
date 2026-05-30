@@ -1,0 +1,14 @@
+{
+	"Targets": [
+		{
+			"Name": "GASstudy",
+			"Path": "..\\Source\\GASstudy.Target.cs",
+			"Type": "Game"
+		},
+		{
+			"Name": "GASstudyEditor",
+			"Path": "..\\Source\\GASstudyEditor.Target.cs",
+			"Type": "Editor"
+		}
+	]
+}

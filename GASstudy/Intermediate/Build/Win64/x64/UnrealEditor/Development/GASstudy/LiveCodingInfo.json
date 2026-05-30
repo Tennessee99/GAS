@@ -1,0 +1,17 @@
+{
+	"RemapUnityFiles": 
+	{
+		"Module.GASstudy.gen.cpp.obj": [
+			"BaseCharacter.gen.cpp.obj",
+			"GASstudy.init.gen.cpp.obj",
+			"GS_AbilitySystemComponent.gen.cpp.obj",
+			"GS_EnemyCharacter.gen.cpp.obj",
+			"GS_GameplayAbility.gen.cpp.obj",
+			"GS_HitReact.gen.cpp.obj",
+			"GS_PlayerController.gen.cpp.obj",
+			"GS_PlayerState.gen.cpp.obj",
+			"GS_Primary.gen.cpp.obj",
+			"PlayerCharacter.gen.cpp.obj"
+		]
+	}
+}

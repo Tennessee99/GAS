@@ -1,0 +1,14 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "e:\\gas\\gasstudy\\source\\gasstudy\\gasstudy.cpp",
+        "ProvidedModule": "",
+        "PCH": "e:\\gas\\gasstudy\\intermediate\\build\\win64\\x64\\gasstudyeditor\\development\\unrealed\\sharedpch.unrealed.project.valapi.valexpapi.cpp20.h.pch",
+        "Includes": [
+            "e:\\gas\\gasstudy\\intermediate\\build\\win64\\x64\\unrealeditor\\development\\gasstudy\\definitions.gasstudy.h",
+            "e:\\gas\\gasstudy\\source\\gasstudy\\gasstudy.h"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}
